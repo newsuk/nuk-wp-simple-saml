@@ -2,7 +2,7 @@
     "name": "newsuk/wp-simple-saml",
 	"type": "wordpress-plugin",
     "require": {
-        "onelogin/php-saml": "4.3.2"
+        "onelogin/php-saml": "4.6.0"
     },
     "autoload": {
         "psr-4": {
